@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapShine - Fun Polaroid Camera App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <h1>✨ SoftBox Camera ✨</h1>
+        <p>Capture your bright moments in a fun polaroid style!</p>
+    </header>
+
+    <main class="camera-container">
+        <video id="webcamFeed" autoplay playsinline></video>
+        <canvas id="photoCanvas" style="display:none;"></canvas>
+
+        <section class="controls">
+            
+            <div class="control-group">
+                <h3>Filters 🎨</h3>
+                <div class="filter-options" id="filterOptions">
+                    <button data-filter="none" class="active">Original</button>
+                    <button data-filter="sepia">Vintage</button>
+                    <button data-filter="grayscale">B&W</button>
+                    <button data-filter="pastel">Soft Pop</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h3>Polaroid Layout 🖼️</h3>
+                <div class="layout-options" id="layoutOptions">
+                    <button data-count="1" class="active">Single</button>
+                    <button data-count="2">Duo</button>
+                    <button data-count="4">Quartet</button>
+                </div>
+            </div>
+
+            <div class="control-group">
+                <h3>Borders & Stickers ✨</h3>
+                <select id="borderSelect">
+                    <option value="default">Classic White</option>
+                    <option value="stars">Starry</option>
+                    <option value="hearts">Lovely Hearts</option>
+                </select>
+                <button id="addStickerBtn">Add Fun Sticker!</button> 
+            </div>
+
+            <button id="captureButton" class="capture-btn">SNAP!</button>
+
+        </section>
+
+        <section class="gallery-section">
+            <h2>Your Snaps! 💖</h2>
+            <div class="photo-gallery" id="photoGallery">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
